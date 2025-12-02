@@ -1,0 +1,57 @@
+/* ==========================================
+   MENÚ SUPERIOR SEPARADO EN SECCIONES
+========================================== */
+.top-menu {
+    width: 100%;
+    background: #3a3737;
+    padding: 20px 30px;
+    border-bottom: 3px solid #d4af37;
+    border-top: 3px solid #d4af37;
+    display: flex;
+    flex-direction: column; /* título arriba, botones abajo */
+    align-items: center;
+    gap: 15px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+}
+
+/* Título */
+.top-menu .title {
+    font-size: 26px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+/* Contenedor de botones */
+.menu-links {
+    display: flex;
+    justify-content: center;
+    gap: 140px;   /* separacion aumentada */
+    margin-top: 10px;
+}
+
+
+/* Botones */
+.menu-links a {
+    padding: 12px 25px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.25s ease;
+}
+
+.menu-links a:hover {
+    background: #d4af37;
+    color: black;
+    transform: scale(1.08);
+}
+
+/* Espacio para que el contenido no sea tapado por el menú */
+.header-space {
+    height: 140px;
+}

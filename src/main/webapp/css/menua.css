@@ -1,0 +1,104 @@
+/* ================================
+    SIDEBAR
+================================ */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #1e1e2f;
+    color: #ffffff;
+    padding: 25px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    box-shadow: 3px 0 10px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Título */
+.sidebar-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffcc00;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Usuario */
+.sidebar-user {
+    font-size: 16px;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.10);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* ================================
+    MENÚ DINÁMICO
+================================ */
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-item {
+    display: block;
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #e5e5e5;
+    background: #2b2b3d;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.25s ease;
+    border-left: 4px solid transparent;
+}
+
+.menu-item:hover {
+    background: #3c3c55;
+    border-left: 4px solid #ffcc00;
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+/* Item activo (si deseas marcarlo desde JSP o agregar una clase) */
+.menu-item.active {
+    background: #454565;
+    border-left: 4px solid #ffee58;
+    font-weight: bold;
+}
+
+/* ================================
+    CONTENIDO PRINCIPAL
+================================ */
+.admin-container {
+    display: flex;
+}
+
+.content {
+    margin-left: 260px; /* Espacio para la sidebar */
+    padding: 30px;
+}
+
+/* ================================
+    TARJETAS DEL CONTENIDO
+================================ */
+.admin-card {
+    border-radius: 12px;
+    background: #ffffff;
+    transition: 0.3s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+.content h2, 
+.content h4 {
+    color: #b30000;
+}

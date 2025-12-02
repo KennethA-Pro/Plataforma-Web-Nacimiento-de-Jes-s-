@@ -1,0 +1,313 @@
+/* ================================
+   FONDO PRINCIPAL
+================================ */
+body {
+    margin: 0;
+    padding: 0;
+    background: url("../imagen/nacim.jpg") no-repeat center center fixed;
+    background-size: cover;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Capa oscura */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    z-index: 1;
+}
+
+/* ===================================
+   ESTRELLAS ANIMADAS
+=================================== */
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2; /* ahora sí encima */
+}
+
+@keyframes caer {
+    0%   { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+}
+
+/* ===================================
+   MENÚ SUPERIOR NAVIDEÑO
+=================================== */
+.top-menu {
+    width: 100%;
+    background: rgba(30, 30, 30, 0.75);
+    border-bottom: 3px solid #d4af37;
+    backdrop-filter: blur(6px);
+    text-align: center;
+    padding: 15px 0;
+    z-index: 3;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.top-menu .title {
+    color: #ffd700;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.menu-links {
+    display: flex;
+    justify-content: center;
+    gap: 130px; /* separación */
+}
+
+.menu-links a {
+    background: rgba(60,60,60,0.85);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.menu-links a:hover {
+    background: #d4af37;
+    color: #000;
+    transform: scale(1.1);
+}
+
+/* espacio del menú */
+.header-space {
+    height: 150px;
+}
+
+/* ===================================
+   TARJETAS BONITAS
+=================================== */
+.card-section {
+    background: rgba(255, 253, 250, 0.88);
+    backdrop-filter: blur(3px);
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid #e2c27c;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+.section-title {
+    font-size: 32px;
+    color: #b30000;
+    margin-bottom: 15px;
+    text-align: center;
+    text-shadow: 1px 1px 3px #fff;
+}
+
+.section-text {
+    text-align: left;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ===================================
+   IMÁGENES
+=================================== */
+.image-frame {
+    width: 100%;
+    max-width: 95%;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+    border: 6px solid #d4af37;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+}
+
+.image-3d {
+    display: block;
+    margin: 30px auto;
+    max-width: 70%;
+    border-radius: 50%;
+    border: 8px double #f5d06f;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.5);
+    transform: perspective(700px) rotateY(6deg);
+}
+
+/* ===================================
+   BOTÓN NAVIDEÑO
+=================================== */
+.btn-christmas {
+    background: linear-gradient(#bf0000, #7b0000);
+    border: 2px solid #f5d06f;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-christmas:hover {
+    background: linear-gradient(#7b0000, #bf0000);
+    transform: scale(1.05);
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+.footer {
+    background: rgba(0, 0, 0, 0.55);
+    color: #ffffff;
+    padding: 12px 0;
+    width: 100%;
+    font-weight: 500;
+}
+
+
+
+/* Fondo oscuro encima del fondo, PERO debajo del contenido */
+.background-overlay {
+    z-index: 1;
+}
+
+
+/* Estrellas encima del overlay */
+.stars {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2; /* debe colocarse encima de la capa oscura */
+}
+
+@keyframes caer {
+    0%   { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+}
+
+
+
+/* MENÚ SUPERIOR */
+.top-menu {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;   /* MUY ENCIMA DE TODO */
+}
+
+/* CONTENIDO */
+.page-content,
+.card-section,
+.hero,
+.container {
+    position: relative;
+    z-index: 10;    /* Encima del overlay */
+}
+
+/* ================================
+   GALERÍA DE IMÁGENES NAVIDEÑA
+================================ */
+
+/* Contenedor de la galería */
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Cada ítem (marco dorado) */
+.gallery-item {
+    width: 260px;
+    height: 260px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 6px solid #d4af37; /* Marco dorado */
+    background: #fffaf0;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.45);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Imagen interna */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Efecto hover suave */
+.gallery-item:hover {
+    transform: scale(1.07);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.6);
+}
+
+/* Espacio antes del hero */
+.hero-spacing {
+    height: 320px; /* Ajusta a gusto */
+}
+
+@media (max-width: 768px) {
+    .hero-spacing {
+        height: 100px; /* versión móvil */
+    }
+}
+
+.star-shape {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    background: yellow;
+    clip-path: polygon(
+        50% 0%,
+        61% 35%,
+        98% 35%,
+        68% 57%,
+        79% 91%,
+        50% 70%,
+        21% 91%,
+        32% 57%,
+        2% 35%,
+        39% 35%
+    );
+    opacity: 0.8;
+}
+.snow-shape {
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: white;
+    clip-path: polygon(
+        50% 0%,
+        60% 30%,
+        100% 30%,
+        65% 50%,
+        100% 70%,
+        60% 70%,
+        50% 100%,
+        40% 70%,
+        0% 70%,
+        35% 50%,
+        0% 30%,
+        40% 30%
+    );
+    opacity: 0.8;
+}
+
+.hero-text-overlay {
+    background: rgba(0,0,0,0.45); /* oscurece un poco */
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 170px; /* altura exacta de tu menú */
+}
+

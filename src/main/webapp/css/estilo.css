@@ -1,0 +1,56 @@
+/* ====== IMAGEN DE FONDO ====== */
+/* Aquí coloca tu imagen de fondo */
+body {
+    background: url("../imagen/fondo.jpg") no-repeat center center fixed;
+    background-size: cover;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Capa oscura encima del fondo */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.65);
+    z-index: -1;
+}
+
+/* ====== CUADRO DE LOGIN ====== */
+.login-box {
+    background: rgba(0,0,0,0.75);
+    width: 380px;
+    border-radius: 8px;
+}
+
+/* Inputs estilo Netflix */
+.input-dark {
+    background-color: #333;
+    border: 1px solid #555;
+    color: white;
+}
+
+.input-dark:focus {
+    background-color: #444;
+    color: white;
+    border-color: #e50914;
+    box-shadow: none;
+}
+
+/* Botón estilo Netflix */
+.btn-danger {
+    background-color: #e50914;
+    border: none;
+    font-size: 1.1rem;
+}
+
+.btn-danger:hover {
+    background-color: #f6121d;
+}
+
+/* Links blancos */
+.link-light:hover {
+    color: #bbb;
+}
